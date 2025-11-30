@@ -1,7 +1,7 @@
 ---
 name: "Subtitle Sorter"
 guid: "e1f630f5-6605-43be-96d8-d89a39c4d946"
-version: "1.0.0.6"
+version: 2
 targetAbi: "10.11.3.0"
 framework: "net9.0"
 overview: "A generic plugin with a filter system for detecting subtitles hidden in subfolders"
@@ -14,4 +14,3 @@ artifacts:
   - "Jellyfin.Plugin.SubtitleSorter.dll"
 changelog: |-
   - Update JellyFin to 11.3 (#2) @jtholen001
-  - Jelly fin 11 update (#1) @jtholen001
