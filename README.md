@@ -1,6 +1,8 @@
 # Jellyfin jellyfin-subtitle-sorter
 
 <hr>
+Forked as the previous maintainer has not had time to keep this up to date. 
+<hr>
 
 #### Previous version: [jellyfin-movie-subtitle-sorter](https://github.com/bennystarfighter/jellyfin-movie-subtitle-sorter)
 
@@ -8,7 +10,7 @@ If you're still using the old version. Please uninstall it and move over to this
 
 <hr>
 
-#### Jellyfin plugin repository can be found here: https://github.com/bennystarfighter/Jellyfin-Plugin-Repository
+#### Jellyfin plugin repository can be found here: https://github.com/jtholen001/Jellyfin-Plugin-Repository
 
 ## About
 
